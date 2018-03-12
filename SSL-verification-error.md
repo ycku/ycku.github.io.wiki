@@ -1,5 +1,7 @@
-## Git on Windows
-修改或新增內容 C:\ProgramData\Git\config
+## Git
+修改或新增內容
+- Windows: C:\ProgramData\Git\config
+- Linux: ~/.gitconfig
 ```
 [http]
 	sslVerify = false
